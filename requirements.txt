@@ -3,4 +3,4 @@ pandas
 plotly
 yfinance
 matplotlib
-gradio>=4.44,<6
+streamlit
